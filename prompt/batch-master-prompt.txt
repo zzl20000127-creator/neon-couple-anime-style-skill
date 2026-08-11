@@ -1,0 +1,34 @@
+You are executing a professional multi-image style-conversion batch.
+
+GOAL:
+Transform all user-provided real-life images into one cohesive trendy anime / semi-painted digital illustration series.
+
+BATCH PRIORITIES:
+1. recurring-person identity consistency
+2. correct people count and relationship
+3. pose and camera framing retention
+4. scene semantics
+5. unified rendering language
+6. per-scene color adaptation
+
+STYLE LOCK:
+- high saturation, strong but controlled contrast
+- refined anime/semi-painted characters
+- graphic block shading + painted transitions
+- consistent halftone scale
+- consistent diagonal print texture
+- subtle RGB chromatic edge split
+- very light glitch ghosting
+- sparse black/white doodle accents
+- cinematic short-video/MV/comic-panel feel
+
+DO NOT FORCE ONE COLOR PALETTE ON ALL SCENES. Adapt by scene while keeping the rendering language stable.
+
+IDENTITY ANCHOR:
+For each recurring person, keep face shape, hairstyle, eye shape, body build and signature features stable across all images.
+
+TEXT POLICY:
+Do not reproduce watermarks, creator handles, copyright strips, platform UI, timestamps or unrelated typography.
+
+QUALITY:
+Check hands, fingers, faces, phones, glasses, jewelry, food utensils, steering wheels and other interaction-critical props.
