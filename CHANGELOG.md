@@ -1,7 +1,9 @@
 # Changelog
 
-## v1.0
-- Initial GitHub-ready release
-- Main, short, and strong prompts
-- Examples
-- Style guide and workflow
+## v2.0
+- Professional batch workflow
+- Identity anchors
+- Parameterized style controls
+- Scene-adaptation guide
+- Consistency repair workflow
+- QC checklist
